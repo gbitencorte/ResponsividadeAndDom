@@ -1,0 +1,19 @@
+.container{
+    width: 960px;
+    margin: 0 auto;
+    
+}
+
+.content-main{
+    width: 593px;
+    float: left;
+    background-color: lightblue;
+    gap: 45px;
+}
+
+.content-sidebar{
+    width: 322px; 
+    float: right;
+    background-color: lightsalmon;
+    gap: 45px;
+}

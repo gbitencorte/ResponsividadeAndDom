@@ -1,0 +1,19 @@
+.container{
+    display: flex;
+    width: 100%;
+    margin: 0 auto;
+    gap: 4,6875%;
+    justify-content: space-around;
+}
+
+.content-main{
+    width: 61.770833%;
+    float: left;
+    background-color: lightblue;
+}
+
+.content-sidebar{
+    width: 33.541666%; 
+    float: right;
+    background-color: lightsalmon;
+}
